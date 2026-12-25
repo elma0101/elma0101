@@ -49,15 +49,15 @@ h1, h2, .title { color: #ff007c !important; }
                                     <rect class="day" x="30" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="45" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="60" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
-                                    <rect class="day" x="75" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
+                                    <rect class="day" x="75" y="0" width="11" height="11" fill="#30a14e" rx="2" ry="2"/>
                                     <rect class="day" x="90" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
                                     <rect class="day" x="105" y="0" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
                                     <rect class="day" x="120" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="135" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
                                     <rect class="day" x="150" y="0" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
-                                    <rect class="day" x="165" y="0" width="11" height="11" fill="#30a14e" rx="2" ry="2"/>
-                                    <rect class="day" x="180" y="0" width="11" height="11" fill="#30a14e" rx="2" ry="2"/>
-                                    <rect class="day" x="195" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
+                                    <rect class="day" x="165" y="0" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
+                                    <rect class="day" x="180" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
+                                    <rect class="day" x="195" y="0" width="11" height="11" fill="#30a14e" rx="2" ry="2"/>
                                 </g>
                             </svg>
                         </div>
@@ -85,11 +85,11 @@ h1, h2, .title { color: #ff007c !important; }
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="423.6999678336928" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="423.6999678336928" y="0" width="14.896598548904564" height="8" fill="#b07219"/>
-                    <rect mask="url(#languages-bar)" x="438.59656638259736" y="0" width="12.141444722569528" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="450.7380111051669" y="0" width="5.402764925414148" height="8" fill="#00B4AB"/>
-                    <rect mask="url(#languages-bar)" x="456.14077603058104" y="0" width="3.8592239694189376" height="8" fill="#f34b7d"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="422.24515157009" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="422.24515157009" y="0" width="14.841577571117838" height="8" fill="#b07219"/>
+                    <rect mask="url(#languages-bar)" x="437.08672914120785" y="0" width="13.685525781925097" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="450.77225492313295" y="0" width="5.3827895939038495" height="8" fill="#00B4AB"/>
+                    <rect mask="url(#languages-bar)" x="456.1550445170368" y="0" width="3.844955482963231" height="8" fill="#f34b7d"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -101,7 +101,7 @@ h1, h2, .title { color: #ff007c !important; }
                                 Python
                             </div>
                             <small>
-                                <div>92.11%</div>
+                                <div>91.79%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -112,7 +112,7 @@ h1, h2, .title { color: #ff007c !important; }
                                 TypeScript
                             </div>
                             <small>
-                                <div>2.64%</div>
+                                <div>2.98%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -136,7 +136,7 @@ h1, h2, .title { color: #ff007c !important; }
                                 Java
                             </div>
                             <small>
-                                <div>3.24%</div>
+                                <div>3.23%</div>
                             </small>
                         </div>
                         <div class="field language details">
